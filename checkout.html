@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Batik Ramawa - Checkout</title>
+<link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+
+<main class="checkout-wrap">
+  <a class="brand" href="index.html">BATIK RAMAWA</a>
+  <p class="crumbs"><a href="cart.html">Cart</a> <span>&rsaquo;</span> Checkout <span>&rsaquo;</span> Complete</p>
+
+  <div class="checkout-grid">
+    <section>
+      <div class="sec-head"><h2>Contact information</h2><a href="signin.html">Sign In</a></div>
+      <label class="field only"><input type="email" placeholder="Email"></label>
+
+      <div class="sec-head" style="margin-top:44px"><h2>Shipping Address</h2><a href="account.html">Edit</a></div>
+      <label class="field"><small>Country</small><input type="text" value="Indonesia"></label>
+      <label class="field"><small>Recipient name</small><input type="text" value="Kresna Andika"></label>
+      <label class="field"><small>Address</small><input type="text" value="Jl. Tanimbar no 22, Kota Malang"></label>
+      <div class="two">
+        <label class="field"><small>City</small><input type="text" value="Kota Malang"></label>
+        <label class="field"><small>Province</small><input type="text" value="Jawa timur"></label>
+      </div>
+      <label class="field only"><input type="tel" placeholder="Phone number"></label>
+
+      <h2 class="pay-title">Payment Method</h2>
+      <p class="pay-note">All transactions are secure and encrypted.</p>
+
+      <div class="pay-box">
+        <a class="pay-head" href="checkout-qris.html">
+          <span class="dot"></span>
+          <span><strong>QRIS</strong><small>Supports GoPay, OVO, DANA, ShopeePay, and all QRIS-compatible e-wallets</small></span>
+        </a>
+      </div>
+      <div class="pay-box">
+        <a class="pay-head is-selected" href="checkout.html" style="min-height:76px">
+          <span class="dot"></span>
+          <span><strong>Automatic Virtual Account</strong><small><span>BCA</span><span>MANDIRI</span><span>BRI</span><span>BNI</span></small></span>
+        </a>
+        <div class="pay-sub">
+          <label class="sub-opt"><input type="radio" name="bank"><span class="brand-bca">BCA</span></label>
+          <label class="sub-opt"><input type="radio" name="bank"><span class="brand-mandiri">mandiri</span></label>
+          <label class="sub-opt"><input type="radio" name="bank"><span class="brand-bri">BRI</span></label>
+          <label class="sub-opt"><input type="radio" name="bank"><span class="brand-bni">BNI</span></label>
+        </div>
+      </div>
+
+      <a class="btn-primary pay-now" href="payment-success.html">Pay Now</a>
+    </section>
+
+    <aside class="order-box order-catalog">
+      <h2>Order Items</h2>
+
+      <!-- 1. BATIK KATUN (MEN) -->
+      <div class="order-target" id="katun-tanahan-prada">
+        <div class="order-item">
+          <img src="image_men/Batik katun.png" alt="Batik Katun">
+          <div><p>Batik Katun</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 425.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 425.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 450.000</strong></div>
+      </div>
+
+      <!-- 2. BATIK SOGAN SOLO (MEN) -->
+      <div class="order-target" id="sogan-sidomukti">
+        <div class="order-item">
+          <img src="image_men/Batik sogan solo.png" alt="Batik Sogan Solo">
+          <div><p>Batik Sogan Solo</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 380.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 380.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 405.000</strong></div>
+      </div>
+
+      <!-- 3. BATIK PARANG (MEN) -->
+      <div class="order-target" id="parang-rusak">
+        <div class="order-item">
+          <img src="image_men/Batik parang.png" alt="Batik Parang">
+          <div><p>Batik Parang</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 410.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 410.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 435.000</strong></div>
+      </div>
+
+      <!-- 4. BATIK MEGA MENDUNG NAVY (MEN) -->
+      <div class="order-target" id="mega-mendung-navy">
+        <div class="order-item">
+          <img src="image_men/batik mega mendung navy.png" alt="Batik Mega Mendung Navy">
+          <div><p>Batik Mega Mendung Navy</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 395.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 395.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 420.000</strong></div>
+      </div>
+
+      <!-- 5. BATIK MODERN (MEN) -->
+      <div class="order-target" id="cap-kawung-geometris">
+        <div class="order-item">
+          <img src="image_men/modern.jpg" alt="Batik Modern">
+          <div><p>Batik Modern</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 350.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 350.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 375.000</strong></div>
+      </div>
+
+      <!-- 6. BATIK PEKALONGAN (MEN) -->
+      <div class="order-target" id="pekalongan-buketan">
+        <div class="order-item">
+          <img src="image_men/pekalongan.jpg" alt="Batik Pekalongan">
+          <div><p>Batik Pekalongan</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 365.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 365.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 390.000</strong></div>
+      </div>
+
+      <!-- 7. BATIK SEKAR JAGAD (MEN) -->
+      <div class="order-target" id="sekar-jagad">
+        <div class="order-item">
+          <img src="image_men/jagad.jpg" alt="Batik Sekar Jagad">
+          <div><p>Batik Sekar Jagad</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 540.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 540.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 565.000</strong></div>
+      </div>
+
+      <!-- 8. BATIK HITAM KLASIK (MEN) -->
+      <div class="order-target" id="truntum-klasik">
+        <div class="order-item">
+          <img src="image_men/hitam.jpg" alt="Batik Hitam Klasik">
+          <div><p>Batik Hitam Klasik</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 330.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 330.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 355.000</strong></div>
+      </div>
+
+      <!-- 9. BATIK TENUN (MEN) -->
+      <div class="order-target" id="tenun-lurik">
+        <div class="order-item">
+          <img src="image_men/tenun.jpg" alt="Batik Tenun">
+          <div><p>Batik Tenun</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 450.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 450.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 475.000</strong></div>
+      </div>
+
+      <!-- 10. BATIK NITIK YOGYA (MEN) -->
+      <div class="order-target" id="nitik-yogya">
+        <div class="order-item">
+          <img src="image_men/yogya.jpg" alt="Batik Nitik Yogya">
+          <div><p>Batik Nitik Yogya</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 485.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 485.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 510.000</strong></div>
+      </div>
+
+      <!-- 11. BATIK WAHYU TUMURUN (MEN) -->
+      <div class="order-target" id="wahyu-tumurun">
+        <div class="order-item">
+          <img src="image_men/tumurun.jpg" alt="Batik Wahyu Tumurun">
+          <div><p>Batik Wahyu Tumurun</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 460.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 460.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 485.000</strong></div>
+      </div>
+
+      <!-- 12. BATIK DOBBY GARUDA (MEN) -->
+      <div class="order-target" id="dobby-garuda">
+        <div class="order-item">
+          <img src="image_men/dobby.jpg" alt="Batik Dobby Garuda">
+          <div><p>Batik Dobby Garuda</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 390.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 390.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 415.000</strong></div>
+      </div>
+
+      <!-- 13. BATIK KERAH SHANGHAI (MEN) -->
+      <div class="order-target" id="kerah-shanghai">
+        <div class="order-item">
+          <img src="image_men/shangai.jpg" alt="Batik Kerah Shanghai">
+          <div><p>Batik Kerah Shanghai</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 385.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 385.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 410.000</strong></div>
+      </div>
+
+      <!-- 14. BATIK KONTEMPORER (MEN) -->
+      <div class="order-target" id="tambal-kontemporer">
+        <div class="order-item">
+          <img src="image_men/kotempororer.jpg" alt="Batik Kontemporer">
+          <div><p>Batik Kontemporer</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 495.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 495.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 520.000</strong></div>
+      </div>
+
+      <!-- 15. BATIK TERRACOTTA (MEN) -->
+      <div class="order-target" id="tanah-terracotta">
+        <div class="order-item">
+          <img src="image_men/ceracota.jpg" alt="Batik Terracotta">
+          <div><p>Batik Terracotta</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 360.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 360.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 385.000</strong></div>
+      </div>
+
+      <!-- 16. BATIK MONOKROM (MEN) -->
+      <div class="order-target" id="abu-monokrom">
+        <div class="order-item">
+          <img src="image_men/monokrom.jpg" alt="Batik Monokrom">
+          <div><p>Batik Monokrom</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 355.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 355.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 380.000</strong></div>
+      </div>
+
+      <!-- 17. BATIK KATUN WANITA SOGAN CENDRAWASIH (WOMEN) -->
+      <div class="order-target" id="sogan-cendrawasih">
+        <div class="order-item">
+          <img src="image_women/Batik cendrawasih.png" alt="Batik Katun Wanita Sogan Cendrawasih">
+          <div><p>Batik Katun Wanita Sogan Cendrawasih</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 325.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 325.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 350.000</strong></div>
+      </div>
+
+      <!-- 18. OUTER BATIK CAP MOTIF TRUNTUM MODERN (WOMEN) -->
+      <div class="order-target" id="truntum-modern">
+        <div class="order-item">
+          <img src="image_women/truntum modern.jpg" alt="Outer Batik Cap Motif Truntum Modern">
+          <div><p>Outer Batik Cap Motif Truntum Modern</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 410.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 410.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 435.000</strong></div>
+      </div>
+
+      <!-- 19. TUNIK BATIK TULIS SEKAR JAGAD (WOMEN) -->
+      <div class="order-target" id="sekar-kinanthi">
+        <div class="order-item">
+          <img src="image_women/batik sekar.png" alt="Tunik Batik Tulis Sekar Jagad">
+          <div><p>Tunik Batik Tulis Sekar Jagad</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 685.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 685.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 710.000</strong></div>
+      </div>
+
+      <!-- 20. BLOUSE BATIK LENGAN LONCENG MOTIF SIDOASIH (WOMEN) -->
+      <div class="order-target" id="blouse-sidoasih">
+        <div class="order-item">
+          <img src="image_women/Blouse Batik Lengan Lonceng Motif Sidoasih.jpg" alt="Blouse Batik Lengan Lonceng Motif Sidoasih">
+          <div><p>Blouse Batik Lengan Lonceng Motif Sidoasih</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 289.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 289.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 314.000</strong></div>
+      </div>
+
+      <!-- 21. VEST BATIK CAP KOMBINASI KATUN LINEN (WOMEN) -->
+      <div class="order-target" id="vest-cap-linen">
+        <div class="order-item">
+          <img src="image_women/Vest Batik Cap Kombinasi Katun Linen.jpg" alt="Vest Batik Cap Kombinasi Katun Linen">
+          <div><p>Vest Batik Cap Kombinasi Katun Linen</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 265.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 265.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 290.000</strong></div>
+      </div>
+
+      <!-- 22. BLOUSE BATIK LENGAN PUFF WARNA SAGE (WOMEN) -->
+      <div class="order-target" id="blouse-puff-sage">
+        <div class="order-item">
+          <img src="image_women/Blouse Batik Lengan Puff Warna Sage.jpg" alt="Blouse Batik Lengan Puff Warna Sage">
+          <div><p>Blouse Batik Lengan Puff Warna Sage</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 295.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 295.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 320.000</strong></div>
+      </div>
+
+      <!-- 23. BLOUSE BATIK TULIS LASEM MERAH MARUN (WOMEN) -->
+      <div class="order-target" id="blouse-lasem-marun">
+        <div class="order-item">
+          <img src="image_women/Blouse Batik Tulis Lasem Merah Marun.jpg" alt="Blouse Batik Tulis Lasem Merah Marun">
+          <div><p>Blouse Batik Tulis Lasem Merah Marun</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 750.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 750.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 775.000</strong></div>
+      </div>
+
+      <!-- 24. CARDIGAN BATIK VISCOSE JATUH LEMBUT (WOMEN) -->
+      <div class="order-target" id="cardigan-viscose">
+        <div class="order-item">
+          <img src="image_women/Cardigan Batik Viscose Jatuh Lembut.jpg" alt="Cardigan Batik Viscose Jatuh Lembut">
+          <div><p>Cardigan Batik Viscose Jatuh Lembut</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 340.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 340.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 365.000</strong></div>
+      </div>
+
+      <!-- 25. CELANA BATIK THAILAND (WOMEN) -->
+      <div class="order-target" id="celana-thailand">
+        <div class="order-item">
+          <img src="image_women/celana batik Thailand.jpg" alt="Celana Batik Thailand">
+          <div><p>Celana Batik Thailand</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 215.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 215.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 240.000</strong></div>
+      </div>
+
+      <!-- 26. DRESS BATIK TANPA LENGAN MOTIF NITIK (WOMEN) -->
+      <div class="order-target" id="dress-nitik">
+        <div class="order-item">
+          <img src="image_women/Dress Batik Tanpa Lengan Motif Nitik.jpg" alt="Dress Batik Tanpa Lengan Motif Nitik">
+          <div><p>Dress Batik Tanpa Lengan Motif Nitik</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 455.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 455.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 480.000</strong></div>
+      </div>
+
+      <!-- 27. FLOWREST BELT BATIK (WOMEN) -->
+      <div class="order-target" id="flowrest-belt">
+        <div class="order-item">
+          <img src="image_women/flowrest belt.jpg" alt="Flowrest Belt Batik">
+          <div><p>Flowrest Belt Batik</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 135.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 135.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 160.000</strong></div>
+      </div>
+
+      <!-- 28. BATIK KAWUNG WANITA (WOMEN) -->
+      <div class="order-target" id="kawung-wanita">
+        <div class="order-item">
+          <img src="image_women/kawung.jpg" alt="Batik Kawung Wanita">
+          <div><p>Batik Kawung Wanita</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 310.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 310.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 335.000</strong></div>
+      </div>
+
+      <!-- 29. BATIK KEBAYA ENCIM (WOMEN) -->
+      <div class="order-target" id="kebaya-encim">
+        <div class="order-item">
+          <img src="image_women/kebaya encim.jpg" alt="Batik Kebaya Encim">
+          <div><p>Batik Kebaya Encim</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 490.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 490.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 515.000</strong></div>
+      </div>
+
+      <!-- 30. KEMEJA BATIK WANITA OVERSIZE MONOKROM (WOMEN) -->
+      <div class="order-target" id="oversize-monokrom">
+        <div class="order-item">
+          <img src="image_women/Kemeja Batik Wanita Oversize Monokrom.jpg" alt="Kemeja Batik Wanita Oversize Monokrom">
+          <div><p>Kemeja Batik Wanita Oversize Monokrom</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 275.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 275.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 300.000</strong></div>
+      </div>
+
+      <!-- 31. ROK LILIT BATIK SOGAN KLASIK (WOMEN) -->
+      <div class="order-target" id="rok-lilit-sogan">
+        <div class="order-item">
+          <img src="image_women/Rok Lilit Batik Sogan Klasik.jpg" alt="Rok Lilit Batik Sogan Klasik">
+          <div><p>Rok Lilit Batik Sogan Klasik</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 229.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 229.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 254.000</strong></div>
+      </div>
+
+      <!-- 32. SETELAN BATIK WANITA (WOMEN) -->
+      <div class="order-target" id="setelan-prada">
+        <div class="order-item">
+          <img src="image_women/setelan wanita.png" alt="Setelan Batik Wanita">
+          <div><p>Setelan Batik Wanita</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 385.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 385.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 410.000</strong></div>
+      </div>
+
+      <!-- 33. BATIK ASIMETRIS WANITA (WOMEN) -->
+      <div class="order-target" id="batik-asimetris">
+        <div class="order-item">
+          <img src="image_women/batik asimetris.jpg" alt="Batik Asimetris Wanita">
+          <div><p>Batik Asimetris Wanita</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 345.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 345.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 370.000</strong></div>
+      </div>
+
+      <!-- 34. SELENDANG BATIK TULIS SUTRA ALAM (WOMEN) -->
+      <div class="order-target" id="selendang-sutra">
+        <div class="order-item">
+          <img src="image_women/Selendang Batik Tulis Sutra Alam.jpg" alt="Selendang Batik Tulis Sutra Alam">
+          <div><p>Selendang Batik Tulis Sutra Alam</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 920.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 920.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 945.000</strong></div>
+      </div>
+
+      <!-- 35. MIDI PARANG KENCANA (WOMEN) -->
+      <div class="order-target" id="midi-parang-kencana">
+        <div class="order-item">
+          <img src="image_women/midi parang kencana.jpg" alt="Midi Parang Kencana">
+          <div><p>Midi Parang Kencana</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 525.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 525.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 550.000</strong></div>
+      </div>
+
+      <!-- 36. BATIK ANAK LENGAN PENDEK (KIDS) -->
+      <div class="order-target" id="anak-parang">
+        <div class="order-item">
+          <img src="image_kids/batik anak lengan pendek.png" alt="Batik Anak Lengan Pendek">
+          <div><p>Batik Anak Lengan Pendek</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 145.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 145.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 170.000</strong></div>
+      </div>
+
+      <!-- 37. BATIK ANAK MEGA MENDUNG (KIDS) -->
+      <div class="order-target" id="anak-mega-mendung">
+        <div class="order-item">
+          <img src="image_kids/batik anak mega mendug.png" alt="Batik Anak Mega Mendung">
+          <div><p>Batik Anak Mega Mendung</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 165.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 165.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 190.000</strong></div>
+      </div>
+
+      <!-- 38. BATIK KUPU ANAK (KIDS) -->
+      <div class="order-target" id="dress-kupu">
+        <div class="order-item">
+          <img src="image_kids/batik kupu.png" alt="Batik Kupu Anak">
+          <div><p>Batik Kupu Anak</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 155.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 155.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 180.000</strong></div>
+      </div>
+
+      <!-- 39. BLOUSE BATIK ANAK LENGAN MOTIF TRUNTUM (KIDS) -->
+      <div class="order-target" id="anak-blouse-truntum">
+        <div class="order-item">
+          <img src="image_kids/Blouse Batik Anak Lengan Motif Truntum.jpg" alt="Blouse Batik Anak Lengan Motif Truntum">
+          <div><p>Blouse Batik Anak Lengan Motif Truntum</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 179.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 179.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 204.000</strong></div>
+      </div>
+
+      <!-- 40. BLOUSE BATIK ANAK PEREMPUAN KERAH PETER PAN (KIDS) -->
+      <div class="order-target" id="anak-peter-pan">
+        <div class="order-item">
+          <img src="image_kids/Blouse Batik Anak Perempuan Kerah Peter Pan.jpg" alt="Blouse Batik Anak Perempuan Kerah Peter Pan">
+          <div><p>Blouse Batik Anak Perempuan Kerah Peter Pan</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 185.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 185.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 210.000</strong></div>
+      </div>
+
+      <!-- 41. DRESS BATIK ANAK PEREMPUAN MOTIF BUKETAN CERIA (KIDS) -->
+      <div class="order-target" id="anak-buketan-ceria">
+        <div class="order-item">
+          <img src="image_kids/Dress Batik Anak Perempuan Motif Buketan Ceria.jpg" alt="Dress Batik Anak Perempuan Motif Buketan Ceria">
+          <div><p>Dress Batik Anak Perempuan Motif Buketan Ceria</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 215.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 215.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 240.000</strong></div>
+      </div>
+
+      <!-- 42. DRESS BATIK ANAK TANPA LENGAN PITA BELAKANG (KIDS) -->
+      <div class="order-target" id="anak-dress-pita">
+        <div class="order-item">
+          <img src="image_kids/Dress Batik Anak Tanpa Lengan Pita Belakang.jpg" alt="Dress Batik Anak Tanpa Lengan Pita Belakang">
+          <div><p>Dress Batik Anak Tanpa Lengan Pita Belakang</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 195.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 195.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 220.000</strong></div>
+      </div>
+
+      <!-- 43. GAMIS BATIK ANAK KATUN PRIMISIMA (KIDS) -->
+      <div class="order-target" id="anak-gamis-primisima">
+        <div class="order-item">
+          <img src="image_kids/Gamis Batik Anak Katun Primisima.jpg" alt="Gamis Batik Anak Katun Primisima">
+          <div><p>Gamis Batik Anak Katun Primisima</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 235.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 235.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 260.000</strong></div>
+      </div>
+
+      <!-- 44. JUMPSUIT BATIK ANAK KASUAL (KIDS) -->
+      <div class="order-target" id="anak-jumpsuit">
+        <div class="order-item">
+          <img src="image_kids/Jumpsuit Batik Anak Kasual.jpg" alt="Jumpsuit Batik Anak Kasual">
+          <div><p>Jumpsuit Batik Anak Kasual</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 189.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 189.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 214.000</strong></div>
+      </div>
+
+      <!-- 45. KEBAYA KUTUBARU ANAK BATIK ENCIM (KIDS) -->
+      <div class="order-target" id="anak-kutubaru">
+        <div class="order-item">
+          <img src="image_kids/Kebaya Kutubaru Anak Batik Encim.jpg" alt="Kebaya Kutubaru Anak Batik Encim">
+          <div><p>Kebaya Kutubaru Anak Batik Encim</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 245.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 245.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 270.000</strong></div>
+      </div>
+
+      <!-- 46. KEMEJA BATIK ANAK KERAH SHANGHAI KASUAL (KIDS) -->
+      <div class="order-target" id="anak-shanghai">
+        <div class="order-item">
+          <img src="image_kids/Kemeja Batik Anak Kerah Shanghai Kasual.jpg" alt="Kemeja Batik Anak Kerah Shanghai Kasual">
+          <div><p>Kemeja Batik Anak Kerah Shanghai Kasual</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 159.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 159.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 184.000</strong></div>
+      </div>
+
+      <!-- 47. KEMEJA BATIK ANAK KOMBINASI POLOS (KIDS) -->
+      <div class="order-target" id="anak-kombinasi-polos">
+        <div class="order-item">
+          <img src="image_kids/Kemeja Batik Anak Kombinasi Polos.jpg" alt="Kemeja Batik Anak Kombinasi Polos">
+          <div><p>Kemeja Batik Anak Kombinasi Polos</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 149.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 149.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 174.000</strong></div>
+      </div>
+
+      <!-- 48. KEMEJA BATIK ANAK LAKI-LAKI KATUN PRIMA PARANG (KIDS) -->
+      <div class="order-target" id="anak-katun-prima-parang">
+        <div class="order-item">
+          <img src="image_kids/Kemeja Batik Anak Laki-Laki Katun Prima Parang.jpg" alt="Kemeja Batik Anak Laki-Laki Katun Prima Parang">
+          <div><p>Kemeja Batik Anak Laki-Laki Katun Prima Parang</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 175.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 175.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 200.000</strong></div>
+      </div>
+
+      <!-- 49. KEMEJA BATIK ANAK MOTIF LERENG PESISIR (KIDS) -->
+      <div class="order-target" id="anak-lereng-pesisir">
+        <div class="order-item">
+          <img src="image_kids/Kemeja Batik Anak Motif Lereng Pesisir.jpg" alt="Kemeja Batik Anak Motif Lereng Pesisir">
+          <div><p>Kemeja Batik Anak Motif Lereng Pesisir</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 169.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 169.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 194.000</strong></div>
+      </div>
+
+      <!-- 50. KEMEJA BATIK ANAK MOTIF MEGA MENDUNG BIRU (KIDS) -->
+      <div class="order-target" id="anak-mega-mendung-biru">
+        <div class="order-item">
+          <img src="image_kids/Kemeja Batik Anak Motif Mega Mendung Biru.jpg" alt="Kemeja Batik Anak Motif Mega Mendung Biru">
+          <div><p>Kemeja Batik Anak Motif Mega Mendung Biru</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 165.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 165.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 190.000</strong></div>
+      </div>
+
+      <!-- 51. ROK BATIK ANAK MODEL SUSUN RUFFLE (KIDS) -->
+      <div class="order-target" id="anak-rok-ruffle">
+        <div class="order-item">
+          <img src="image_kids/Rok Batik Anak Model Susun Ruffle.jpg" alt="Rok Batik Anak Model Susun Ruffle">
+          <div><p>Rok Batik Anak Model Susun Ruffle</p><p class="meta"><span>Size L</span><span>1 item</span></p><p>Rp 139.000</p></div>
+        </div>
+        <hr>
+        <div class="sum"><span>Product Subtotal</span><span>Rp 139.000</span></div>
+        <div class="sum"><span>Shipping Fee</span><span>Rp 25.000</span></div>
+        <div class="sum total"><span>Total Payment</span><strong>Rp 164.000</strong></div>
+      </div>
+
+    </aside>
+  </div>
+</main>
+
+</body>
+</html>

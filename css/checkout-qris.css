@@ -1,0 +1,139 @@
+/* Batik Rahmawa — checkout-qris.css (khusus halaman checkout-qris.html) */
+/* ===== Gaya dasar (variabel, reset, font) ===== */
+/* Reset margin & padding */
+*{box-sizing:border-box;margin:0;padding:0}
+/* Variabel warna tema */
+:root{
+  --bg:#f4f1e9;--green:#18403a;--gold:#e0b46a;--gold-logo:#ffb955;
+  --rust:#a8422b;--peach:#fbece4;--mint:#e6f0e8;--line:#e5dfd0;
+  --muted:#6b726e;--white:#fff;--grey:#eeede6;
+}
+/* Scroll halus saat klik anchor */
+html{scroll-behavior:smooth}
+/* Font, warna & ukuran teks dasar */
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--green);font-size:14px;line-height:1.5}
+/* Link tanpa garis bawah */
+a{color:inherit;text-decoration:none}
+/* Hilangkan bullet list */
+ul{list-style:none}
+/* Gambar mengikuti lebar wadah */
+img{display:block;max-width:100%}
+.serif{font-family:'Cormorant Garamond',serif;font-weight:500}
+
+/* ===== TOMBOL ===== */
+/* Tombol hijau utama */
+.btn-primary{display:block;background:var(--green);color:#fff;text-align:center;font-weight:700;font-size:14px;padding:19px;border-radius:10px}
+/* Tombol putih berbingkai */
+.btn-outline{display:block;background:#fff;color:var(--green);text-align:center;font-size:14px;font-weight:500;padding:18px;border-radius:10px;border:1px solid var(--line)}
+/* Tombol emas */
+.btn-gold{display:inline-block;width:fit-content;background:var(--gold);color:var(--green);padding:14px 28px;border-radius:6px;font-size:12px;font-weight:500;text-transform:uppercase}
+/* Tombol hitam */
+.btn-black{display:inline-block;background:#000;color:#fff;font-family:'Cormorant Garamond',serif;font-size:20px;letter-spacing:2px;text-transform:uppercase;padding:14px 44px}
+
+/* ===== CHECKOUT ===== */
+/* Wadah halaman checkout */
+.checkout-wrap{padding:44px 160px 50px}
+.checkout-wrap .brand{font-size:32px;font-weight:700;color:var(--green)}
+.crumbs{font-size:12px;color:var(--muted);margin:22px 0 40px}
+.crumbs span{margin:0 4px}
+/* Form (kiri) + ringkasan (kanan) */
+.checkout-grid{display:grid;grid-template-columns:640px 650px;gap:100px;align-items:start}
+/* Judul bagian form + link */
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:6px}
+.sec-head h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:34px}
+.sec-head a{font-size:12px}
+/* Kotak input form */
+.field{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:12px;min-height:56px}
+.field small{display:block;font-size:10px;color:var(--muted)}
+.field input{width:100%;border:0;outline:0;font-family:inherit;font-size:14px;color:var(--green);background:transparent;padding:0}
+.field.only{display:flex;align-items:center}
+.field input::placeholder{color:var(--muted)}
+/* Dua kolom input */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pay-title{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:34px;margin-top:50px}
+.pay-note{font-size:13px;color:var(--muted);margin-bottom:40px}
+/* Kotak opsi pembayaran */
+.pay-box{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;margin-bottom:12px}
+.pay-head{display:flex;gap:16px;padding:18px 16px;min-height:110px}
+/* Opsi pembayaran terpilih */
+.pay-head.is-selected{background:var(--mint)}
+.pay-head .dot{flex:none;width:20px;height:20px;border-radius:50%;border:1px solid var(--line);background:#fff;margin-top:2px}
+.pay-head.is-selected .dot{border:6px solid var(--green)}
+.pay-head strong{display:block;font-weight:400;font-size:16px}
+.pay-head small{display:block;font-size:11px;color:var(--muted);margin-top:14px}
+.pay-head small span{margin-right:14px}
+/* Daftar bank / e-wallet */
+.pay-sub{background:#ebebeb;padding:8px 10px 20px;border-top:1px solid #333}
+/* Satu pilihan bank / e-wallet */
+.sub-opt{display:flex;align-items:center;gap:16px;background:#fff;padding:6px 16px;margin-bottom:8px;border-radius:4px;cursor:pointer;height:38px}
+.sub-opt input{accent-color:var(--green)}
+/* Warna teks logo bank & e-wallet */
+.brand-bri{color:#00529c;font-weight:800;font-size:22px}
+.brand-bni{color:#0b6a73;font-weight:800;font-size:24px}
+.brand-bni b{color:#f26722}
+.brand-mandiri{color:#003d79;font-weight:700;font-size:15px}
+.brand-dana{color:#118eea;font-weight:800;letter-spacing:3px;font-size:14px}
+.brand-gopay{color:#00aed6;font-weight:800;font-size:13px}
+.brand-ovo{color:#4c3494;font-weight:800;font-size:18px;letter-spacing:1px}
+/* Tombol bayar */
+.pay-now{margin-top:12px;padding:23px;border-radius:12px}
+/* Kotak ringkasan pesanan */
+.order-box{background:#fff;border:1px solid var(--line);border-radius:30px;padding:34px 38px 50px}
+.order-box h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:34px;margin-bottom:6px}
+/* Satu produk di ringkasan */
+.order-item{display:flex;gap:20px;margin-bottom:20px}
+.order-item img{width:74px;height:94px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.order-item p{font-size:13px}
+.order-item .meta{font-size:11px;color:var(--muted);margin:22px 0 8px}
+.order-item .meta span{margin-right:10px}
+/* Kolom kode diskon */
+.discount{display:flex;gap:12px;border-top:1px solid var(--line);padding-top:26px;margin:26px 0 40px}
+.discount input{flex:1;height:56px;border:1px solid var(--line);border-radius:12px;padding:0 14px;font-family:inherit;font-size:14px}
+.discount a{display:flex;align-items:center;justify-content:center;width:100px;background:var(--gold);border-radius:12px;font-size:13px}
+/* Baris subtotal / ongkir */
+.sum{display:flex;justify-content:space-between;font-size:14px;margin-bottom:16px}
+/* Baris total bayar */
+.sum.total{border-top:1px solid var(--line);margin-top:30px;padding-top:30px;align-items:center;font-size:18px;font-weight:700;margin-bottom:0}
+.sum.total strong{font-size:30px}
+/* Versi QRIS: tanpa kode diskon */
+.order-box.compact .discount{display:none}
+.order-box.compact hr{border:0;border-top:1px solid var(--line);margin:40px 0 38px}
+
+/* ===== RESPONSIF ===== */
+@media (max-width:1100px){
+  .checkout-grid{grid-template-columns:1fr}
+  .checkout-wrap{padding-left:20px;padding-right:20px}
+}
+
+
+/* ===== ANIMASI (CSS murni, tanpa JS) ===== */
+/* Pengganti GSAP: judul muncul naik dari bawah */
+@keyframes rise-in{
+  from{opacity:0;translate:0 .6em;clip-path:inset(0 0 100% 0)}
+  to{opacity:1;translate:0 0;clip-path:inset(-.2em -.1em -.2em -.1em)}
+}
+/* Default (semua browser): animasi saat halaman dibuka */
+.pay-title{animation:rise-in .9s cubic-bezier(.22,1,.36,1) backwards}
+
+/* Hover tombol: naik sedikit */
+.btn-primary{transition:transform .25s}
+@media (hover:hover){
+  .btn-primary:hover{transform:translateY(-2px)}}
+
+/* Browser modern: animasi mengikuti posisi scroll (seperti ScrollTrigger) */
+@supports (animation-timeline:view()){
+  .pay-title{animation:rise-in linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+}
+
+/* Pengganti Lenis: scroll halus saat klik link anchor (efek inersia roda mouse tidak bisa lewat CSS) */
+html{scroll-behavior:smooth}
+
+/* Hormati pengguna yang memilih "kurangi animasi" */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+
+.order-catalog .order-target{display:none}
+.order-catalog .order-target:target{display:block}
+.order-catalog:not(:has(.order-target:target)) .order-target:first-of-type{display:block}

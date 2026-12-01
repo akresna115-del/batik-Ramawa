@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Batik Ramawa - Payment Failed</title>
+<link rel="stylesheet" href="css/payment-failed.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="index.html">BATIK RAMAWA</a>
+  <nav class="main-nav">
+    <a href="index.html">Home</a>
+    <a href="collection.html">Collection</a>
+    <a href="#">About Us</a>
+  </nav>
+  <div class="header-tools">
+    <a href="account.html">Account</a>
+    <a href="#" aria-label="Search"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="10" cy="10" r="7"/><path d="M15.5 15.5L22 22"/></svg></a>
+    <a class="cart-link" href="cart.html" aria-label="Cart"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 9h18l-2 11H5L3 9z"/><path d="M12 3v6"/></svg><span class="cart-count" id="cart-count">0</span></a>
+  </div>
+</header>
+
+<main class="result-main">
+  <section class="result-card">
+    <div class="status-icon fail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 5l14 14M19 5L5 19"/></svg></div>
+    <h1 class="fail">Payment Failed</h1>
+    <p class="sub">Sorry, your transaction could not be processed</p>
+    <div class="kv-wrap">
+      <div class="kv"><span class="k">Reason for Failure</span><span class="v" id="fail-reason">Insufficient Funds</span></div>
+      <div class="kv"><span class="k">Amount Due</span><span class="v big" id="amount-due">Rp 0</span></div>
+    </div>
+
+    <p class="note">Please check your bank account or e-wallet balance before trying again.</p>
+    <div class="result-actions">
+      <a class="btn-primary" href="order-failed.html">View Order Details</a>
+      <a class="btn-outline" href="index.html">Back to Home</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-brand">BATIK RAMAWA</div>
+  <div><h4>CONTACT</h4><p>(+62) 812-1668-0419<br>(+62) 812-1657-4272<br><a href="mailto:BatikRamawa02@gmail.com">BatikRamawa02@gmail.com</a></p></div>
+  <div><h4>LOCATION</h4><p>Jl. Tanimbar No. 22<br>Klojen- Kasin<br>Kota Malang</p></div>
+  <div><h4>FOLLOW US</h4><p><a href="#">Instagram</a><br><a href="#">Tiktok</a><br><a href="#">WhatsApp</a></p></div>
+</footer>
+
+</body>
+</html>

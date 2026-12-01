@@ -1,0 +1,143 @@
+/* Batik Rahmawa — account.css (khusus halaman account.html) */
+/* ===== Gaya dasar (variabel, reset, font) ===== */
+/* Reset margin & padding */
+*{box-sizing:border-box;margin:0;padding:0}
+/* Variabel warna tema */
+:root{
+  --bg:#f4f1e9;--green:#18403a;--gold:#e0b46a;--gold-logo:#ffb955;
+  --rust:#a8422b;--peach:#fbece4;--mint:#e6f0e8;--line:#e5dfd0;
+  --muted:#6b726e;--white:#fff;--grey:#eeede6;
+}
+/* Scroll halus saat klik anchor */
+html{scroll-behavior:smooth}
+/* Font, warna & ukuran teks dasar */
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--green);font-size:14px;line-height:1.5}
+/* Link tanpa garis bawah */
+a{color:inherit;text-decoration:none}
+/* Hilangkan bullet list */
+ul{list-style:none}
+/* Gambar mengikuti lebar wadah */
+img{display:block;max-width:100%}
+.serif{font-family:'Cormorant Garamond',serif;font-weight:500}
+
+/* ===== HEADER ===== */
+/* Header: 3 kolom (logo, menu, tools) */
+.site-header{position:relative;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:24px 64px;z-index:20}
+/* Teks logo */
+.logo{font-size:26px;font-weight:700;letter-spacing:.5px;color:var(--green)}
+/* Wadah menu utama + sub menu */
+.nav-wrap{display:flex;flex-direction:column;align-items:center}
+/* Menu utama */
+.main-nav{display:flex;gap:48px;font-size:14px;text-transform:uppercase}
+.main-nav a{display:inline-block;padding:4px 0;font-weight:500}
+/* Menu aktif: tebal & bergaris bawah */
+.main-nav a.active{text-decoration:underline;text-underline-offset:5px;font-weight:700;color:#000}
+/* Sub menu Men/Women/Kids */
+.sub-nav{display:flex;gap:16px;font-size:11px;font-weight:500;margin-top:2px}
+.sub-nav a.active{text-decoration:underline;text-underline-offset:4px;font-weight:700;color:#000}
+/* Akun, pencarian, keranjang */
+.header-tools{display:flex;justify-content:flex-end;align-items:center;gap:12px;font-size:14px;text-transform:uppercase}
+/* Ukuran ikon SVG */
+.icon{width:30px;height:30px;display:block}
+/* Ikon keranjang */
+.cart-link{position:relative;display:block;width:30px;height:30px}
+/* Angka di atas ikon keranjang */
+.cart-count{position:absolute;left:0;right:0;top:12px;text-align:center;font-size:9px;line-height:1}
+
+/* Header versi halaman listing (lebih kecil) */
+.site-header.is-listing{background:var(--grey);padding:14px 36px}
+.is-listing .logo{font-size:15px}
+.is-listing .main-nav{gap:32px;font-size:12px}
+.is-listing .main-nav a{font-family:'Cormorant Garamond',serif;font-size:15px;font-weight:500}
+.is-listing .main-nav a.active{text-decoration:underline;text-underline-offset:5px;font-weight:700;color:#000}
+.is-listing .header-tools{font-size:9px}
+.is-listing .icon{width:22px;height:22px}
+.is-listing .cart-link{width:22px;height:22px}
+.is-listing .cart-count{top:9px;font-size:7px}
+
+/* Dropdown Category lebar penuh & tidak hilang saat kursor turun */
+/* Area hover agar dropdown tidak hilang */
+.has-dropdown{padding-bottom:26px;margin-bottom:-26px}
+/* Dropdown kategori lebar penuh */
+.dropdown{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);padding:24px 36px 48px;box-shadow:0 8px 20px rgba(24,64,58,.08);text-align:left;z-index:30;border-top:1px solid var(--line)}
+.dropdown h4{font-family:'Cormorant Garamond',serif;font-size:15px;font-weight:600;margin-bottom:12px}
+.dropdown li{font-size:11px;margin:8px 0}
+.dropdown a{font-family:'DM Sans',sans-serif !important;font-size:11px !important;padding:2px 0 !important}
+.dropdown a:hover{text-decoration:underline;color:#000}
+.has-dropdown:hover .dropdown,.has-dropdown:focus-within .dropdown{display:block}
+
+/* Kolom Pencarian di Header (Tanpa JS) */
+/* Checkbox pencarian (disembunyikan) */
+.search-toggle{display:none}
+/* Ikon pencarian */
+.search-btn{cursor:pointer;display:flex;align-items:center}
+/* Kolom pencarian */
+.search-inline{display:none;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:4px 10px;gap:6px}
+.search-inline input{border:0;outline:0;background:transparent;font-family:inherit;font-size:11px;color:var(--green);width:170px;text-transform:none}
+.search-inline input::placeholder{color:var(--muted)}
+.search-close{cursor:pointer;font-size:11px;color:var(--muted);line-height:1}
+/* Buka pencarian saat checkbox aktif */
+#toggle-search:checked ~ .header-tools .search-inline{display:flex}
+#toggle-search:checked ~ .header-tools .search-btn{display:none}
+
+/* ===== FOOTER ===== */
+/* Footer 4 kolom */
+.site-footer{background:var(--green);color:#fff;display:grid;grid-template-columns:520px 398px 360px 1fr;padding:56px 82px 100px;margin-top:0}
+/* Nama brand di footer */
+.footer-brand{color:var(--gold);font-size:26px;font-weight:700}
+.site-footer h4{font-size:13px;font-weight:400;margin-bottom:24px}
+.site-footer p{font-size:13px;line-height:20px}
+
+/* ===== ACCOUNT ===== */
+/* Layout profil + form */
+.account{display:grid;grid-template-columns:380px 800px;gap:40px;justify-content:center;padding:60px 0 205px}
+/* Kartu profil hijau */
+.profile{background:var(--green);color:#fff;border-radius:30px;text-align:center;padding:120px 20px;min-height:740px}
+/* Foto profil bulat */
+.avatar{width:120px;height:120px;border-radius:50%;margin:0 auto 48px;border:3px solid #f0b95b;overflow:hidden;background:linear-gradient(135deg,#f0b95b,#2aa7a0,#e8e255)}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.profile h2{font-size:28px;font-weight:700;margin-bottom:10px}
+.profile p{font-size:16px}
+/* Kartu form akun */
+.account-form{background:#fff;border-radius:30px;padding:56px 60px}
+.account-form h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:46px;text-transform:uppercase;letter-spacing:1px;line-height:1.1;margin-bottom:16px}
+.account-form label{display:block;font-size:13px;margin:0 0 10px}
+/* Kotak input akun */
+.account-form .in{display:flex;align-items:center;gap:10px;width:600px;height:56px;border:1px solid var(--line);border-radius:10px;padding:0 16px;margin-bottom:34px;font-size:14px}
+.account-form .in input{border:0;outline:0;font-family:inherit;font-size:14px;color:var(--green);width:100%;background:transparent}
+.account-form .in svg{width:22px;height:22px;flex:none}
+/* Tombol keluar */
+.sign-out{display:flex;align-items:center;justify-content:center;width:600px;height:54px;border-radius:10px;background:var(--peach);color:var(--rust);border:1px solid #efc7b4;font-size:14px;margin-top:50px}
+
+/* ===== RESPONSIF ===== */
+@media (max-width:1100px){
+  .site-header{padding:18px 24px}
+  .main-nav{gap:20px}
+  .site-footer{grid-template-columns:1fr 1fr;gap:30px;padding:40px 24px}
+  .account{grid-template-columns:1fr}
+  .account-form .in,.sign-out{width:100%}
+}
+
+
+/* ===== ANIMASI (CSS murni, tanpa JS) ===== */
+/* Pengganti GSAP: judul muncul naik dari bawah */
+@keyframes rise-in{
+  from{opacity:0;translate:0 .6em;clip-path:inset(0 0 100% 0)}
+  to{opacity:1;translate:0 0;clip-path:inset(-.2em -.1em -.2em -.1em)}
+}
+/* Default (semua browser): animasi saat halaman dibuka */
+.account-form h1{animation:rise-in .9s cubic-bezier(.22,1,.36,1) backwards}
+
+/* Browser modern: animasi mengikuti posisi scroll (seperti ScrollTrigger) */
+@supports (animation-timeline:view()){
+  .account-form h1{animation:rise-in linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+}
+
+/* Pengganti Lenis: scroll halus saat klik link anchor (efek inersia roda mouse tidak bisa lewat CSS) */
+html{scroll-behavior:smooth}
+
+/* Hormati pengguna yang memilih "kurangi animasi" */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}

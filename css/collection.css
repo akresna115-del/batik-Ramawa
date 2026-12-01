@@ -1,0 +1,478 @@
+/* RESET & VARIABEL WARNA */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #f4f1e9;
+  --green: #18403a;
+  --gold: #e0b46a;
+  --rust: #a8422b;
+  --line: #e5dfd0;
+  --muted: #6b726e;
+  --grey: #eeede6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--green);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* HEADER & NAVIGASI */
+.site-header {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 24px 64px;
+  z-index: 20;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.nav-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main-nav {
+  display: flex;
+  gap: 48px;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.main-nav a {
+  padding: 4px 0;
+  font-weight: 500;
+}
+
+.main-nav a.active {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  font-weight: 700;
+  color: #000;
+}
+
+.sub-nav {
+  display: flex;
+  gap: 16px;
+  font-size: 11px;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.header-tools {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.icon, .cart-link {
+  width: 30px;
+  height: 30px;
+  display: block;
+}
+
+.cart-link {
+  position: relative;
+}
+
+.cart-count {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 12px;
+  text-align: center;
+  font-size: 9px;
+  line-height: 1;
+}
+
+/* DROPDOWN & SEARCH HEADER */
+.has-dropdown {
+  padding-bottom: 26px;
+  margin-bottom: -26px;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  background: var(--bg);
+  padding: 24px 36px 48px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  z-index: 30;
+  border-top: 1px solid var(--line);
+}
+
+.dropdown h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.dropdown li {
+  font-size: 11px;
+  margin: 8px 0;
+}
+
+.dropdown a:hover {
+  text-decoration: underline;
+  color: #000;
+}
+
+.has-dropdown:hover .dropdown {
+  display: block;
+}
+
+.search-toggle {
+  display: none;
+}
+
+.search-btn {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.search-inline {
+  display: none;
+  align-items: center;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 4px 10px;
+  gap: 6px;
+}
+
+.search-inline input {
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: 11px;
+  color: var(--green);
+  width: 170px;
+}
+
+.search-close {
+  cursor: pointer;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+#toggle-search:checked ~ .header-tools .search-inline {
+  display: flex;
+}
+
+#toggle-search:checked ~ .header-tools .search-btn {
+  display: none;
+}
+
+/* HERO BANNER */
+.hero {
+  width: 100%;
+  background: var(--green);
+  color: #fff;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 360px;
+  position: relative;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 64px;
+}
+
+.hero-eyebrow {
+  color: var(--gold);
+  font-size: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  font-size: 64px;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.hero p {
+  font-size: 17px;
+  max-width: 360px;
+  color: #e7efe9;
+}
+
+.hero-count {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
+  letter-spacing: 2px;
+  margin-top: 12px;
+}
+
+.hero-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 360px;
+}
+
+.hero-arrows {
+  position: absolute;
+  right: 30px;
+  bottom: 14px;
+  display: flex;
+  gap: 20px;
+  font-size: 18px;
+}
+
+/* TOMBOL */
+.btn-gold {
+  display: inline-block;
+  width: fit-content;
+  background: var(--gold);
+  color: var(--green);
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  transition: 0.2s;
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+}
+
+/* SECTION UMUM */
+.section {
+  padding: 48px 36px;
+}
+
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 30px;
+  margin-bottom: 28px;
+}
+
+.section-sub {
+  font-family: 'Cormorant Garamond', serif;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 18px;
+}
+
+.section-title.big {
+  font-size: 34px;
+  margin-bottom: 22px;
+}
+
+.hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 0 36px;
+}
+
+/* GRID KARTU PRODUK */
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.card {
+  display: block;
+  background: #fff;
+  border-radius: 14px;
+  padding: 6px 6px 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(24, 64, 58, 0.15);
+}
+
+.card:active {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 18px 32px rgba(24, 64, 58, 0.22);
+}
+
+.card-img {
+  aspect-ratio: 3/4;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--grey);
+}
+
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .card-img img {
+  transform: scale(1.05);
+}
+
+.card-name {
+  font-size: 12px;
+  margin: 10px 8px 6px;
+}
+
+.card-price {
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0 8px;
+}
+
+.card-rate {
+  font-size: 11px;
+  color: var(--rust);
+  margin: 2px 8px 0;
+}
+
+/* RAMAWA EVERYDAY 2 SLIDE */
+.slide-radio,
+.ev-panel {
+  display: none;
+}
+
+#ev-1:checked ~ #ev-panel-1,
+#ev-2:checked ~ #ev-panel-2 {
+  display: grid;
+}
+
+.slide-nav {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.slide-nav label {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 16px;
+  padding: 4px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#ev-1:checked ~ .slide-nav label[for="ev-1"],
+#ev-2:checked ~ .slide-nav label[for="ev-2"] {
+  background: var(--green);
+  color: #fff;
+  border-color: var(--green);
+}
+
+/* TAB BEST SELLER & NEW ARRIVAL (FOTO ATAS & BAWAH BERGANTIAN) */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-bottom: 24px;
+}
+
+.tab-radio,
+.tab-panel {
+  display: none;
+}
+
+.tabs label {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+#tab-best:checked ~ .tabs label[for="tab-best"],
+#tab-new:checked ~ .tabs label[for="tab-new"] {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  font-weight: 700;
+}
+
+#tab-best:checked ~ #best-seller,
+#tab-new:checked ~ #new-arrival {
+  display: grid;
+}
+
+/* FOOTER */
+.site-footer {
+  background: var(--green);
+  color: #fff;
+  display: grid;
+  grid-template-columns: 520px 398px 360px 1fr;
+  padding: 56px 82px 100px;
+}
+
+.footer-brand {
+  color: var(--gold);
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.site-footer h4 {
+  font-size: 13px;
+  font-weight: 400;
+  margin-bottom: 24px;
+}
+
+.site-footer p {
+  font-size: 13px;
+  line-height: 20px;
+}
+
+/* RESPONSIF */
+@media (max-width: 1100px) {
+  .site-header { padding: 18px 24px; }
+  .main-nav { gap: 20px; }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .hero { grid-template-columns: 1fr; }
+  .site-footer { grid-template-columns: 1fr 1fr; gap: 30px; padding: 40px 24px; }
+}

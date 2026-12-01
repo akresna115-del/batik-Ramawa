@@ -1,0 +1,187 @@
+/* Batik Rahmawa — payment-success.css (khusus halaman payment-success.html) */
+/* ===== Gaya dasar (variabel, reset, font) ===== */
+/* Reset margin & padding */
+*{box-sizing:border-box;margin:0;padding:0}
+/* Variabel warna tema */
+:root{
+  --bg:#f4f1e9;--green:#18403a;--gold:#e0b46a;--gold-logo:#ffb955;
+  --rust:#a8422b;--peach:#fbece4;--mint:#e6f0e8;--line:#e5dfd0;
+  --muted:#6b726e;--white:#fff;--grey:#eeede6;
+}
+/* Scroll halus saat klik anchor */
+html{scroll-behavior:smooth}
+/* Font, warna & ukuran teks dasar */
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--green);font-size:14px;line-height:1.5}
+/* Link tanpa garis bawah */
+a{color:inherit;text-decoration:none}
+/* Hilangkan bullet list */
+ul{list-style:none}
+/* Gambar mengikuti lebar wadah */
+img{display:block;max-width:100%}
+.serif{font-family:'Cormorant Garamond',serif;font-weight:500}
+
+/* ===== HEADER ===== */
+/* Header: 3 kolom (logo, menu, tools) */
+.site-header{position:relative;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:24px 64px;z-index:20}
+/* Teks logo */
+.logo{font-size:26px;font-weight:700;letter-spacing:.5px;color:var(--green)}
+/* Wadah menu utama + sub menu */
+.nav-wrap{display:flex;flex-direction:column;align-items:center}
+/* Menu utama */
+.main-nav{display:flex;gap:48px;font-size:14px;text-transform:uppercase}
+.main-nav a{display:inline-block;padding:4px 0;font-weight:500}
+/* Menu aktif: tebal & bergaris bawah */
+.main-nav a.active{text-decoration:underline;text-underline-offset:5px;font-weight:700;color:#000}
+/* Sub menu Men/Women/Kids */
+.sub-nav{display:flex;gap:16px;font-size:11px;font-weight:500;margin-top:2px}
+.sub-nav a.active{text-decoration:underline;text-underline-offset:4px;font-weight:700;color:#000}
+/* Akun, pencarian, keranjang */
+.header-tools{display:flex;justify-content:flex-end;align-items:center;gap:12px;font-size:14px;text-transform:uppercase}
+/* Ukuran ikon SVG */
+.icon{width:30px;height:30px;display:block}
+/* Ikon keranjang */
+.cart-link{position:relative;display:block;width:30px;height:30px}
+/* Angka di atas ikon keranjang */
+.cart-count{position:absolute;left:0;right:0;top:12px;text-align:center;font-size:9px;line-height:1}
+
+/* Header versi halaman listing (lebih kecil) */
+.site-header.is-listing{background:var(--grey);padding:14px 36px}
+.is-listing .logo{font-size:15px}
+.is-listing .main-nav{gap:32px;font-size:12px}
+.is-listing .main-nav a{font-family:'Cormorant Garamond',serif;font-size:15px;font-weight:500}
+.is-listing .main-nav a.active{text-decoration:underline;text-underline-offset:5px;font-weight:700;color:#000}
+.is-listing .header-tools{font-size:9px}
+.is-listing .icon{width:22px;height:22px}
+.is-listing .cart-link{width:22px;height:22px}
+.is-listing .cart-count{top:9px;font-size:7px}
+
+/* Dropdown Category lebar penuh & tidak hilang saat kursor turun */
+/* Area hover agar dropdown tidak hilang */
+.has-dropdown{padding-bottom:26px;margin-bottom:-26px}
+/* Dropdown kategori lebar penuh */
+.dropdown{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);padding:24px 36px 48px;box-shadow:0 8px 20px rgba(24,64,58,.08);text-align:left;z-index:30;border-top:1px solid var(--line)}
+.dropdown h4{font-family:'Cormorant Garamond',serif;font-size:15px;font-weight:600;margin-bottom:12px}
+.dropdown li{font-size:11px;margin:8px 0}
+.dropdown a{font-family:'DM Sans',sans-serif !important;font-size:11px !important;padding:2px 0 !important}
+.dropdown a:hover{text-decoration:underline;color:#000}
+.has-dropdown:hover .dropdown,.has-dropdown:focus-within .dropdown{display:block}
+
+/* Kolom Pencarian di Header (Tanpa JS) */
+/* Checkbox pencarian (disembunyikan) */
+.search-toggle{display:none}
+/* Ikon pencarian */
+.search-btn{cursor:pointer;display:flex;align-items:center}
+/* Kolom pencarian */
+.search-inline{display:none;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:4px 10px;gap:6px}
+.search-inline input{border:0;outline:0;background:transparent;font-family:inherit;font-size:11px;color:var(--green);width:170px;text-transform:none}
+.search-inline input::placeholder{color:var(--muted)}
+.search-close{cursor:pointer;font-size:11px;color:var(--muted);line-height:1}
+/* Buka pencarian saat checkbox aktif */
+#toggle-search:checked ~ .header-tools .search-inline{display:flex}
+#toggle-search:checked ~ .header-tools .search-btn{display:none}
+
+/* ===== FOOTER ===== */
+/* Footer 4 kolom */
+.site-footer{background:var(--green);color:#fff;display:grid;grid-template-columns:520px 398px 360px 1fr;padding:56px 82px 100px;margin-top:0}
+/* Nama brand di footer */
+.footer-brand{color:var(--gold);font-size:26px;font-weight:700}
+.site-footer h4{font-size:13px;font-weight:400;margin-bottom:24px}
+.site-footer p{font-size:13px;line-height:20px}
+
+/* ===== TOMBOL ===== */
+/* Tombol hijau utama */
+.btn-primary{display:block;background:var(--green);color:#fff;text-align:center;font-weight:700;font-size:14px;padding:19px;border-radius:10px}
+/* Tombol putih berbingkai */
+.btn-outline{display:block;background:#fff;color:var(--green);text-align:center;font-size:14px;font-weight:500;padding:18px;border-radius:10px;border:1px solid var(--line)}
+/* Tombol emas */
+.btn-gold{display:inline-block;width:fit-content;background:var(--gold);color:var(--green);padding:14px 28px;border-radius:6px;font-size:12px;font-weight:500;text-transform:uppercase}
+/* Tombol hitam */
+.btn-black{display:inline-block;background:#000;color:#fff;font-family:'Cormorant Garamond',serif;font-size:20px;letter-spacing:2px;text-transform:uppercase;padding:14px 44px}
+
+/* ===== HASIL PEMBAYARAN ===== */
+/* Wadah halaman hasil */
+.result-main{padding:44px 0 80px}
+/* Kartu hasil pembayaran */
+.result-card{width:728px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:30px;padding:32px 62px 40px;box-shadow:0 8px 24px rgba(24,64,58,.06)}
+/* Lingkaran ikon status */
+.status-icon{width:72px;height:72px;border-radius:50%;background:var(--mint);margin:0 auto 22px;display:flex;align-items:center;justify-content:center}
+/* Ikon status gagal (merah) */
+.status-icon.fail{background:var(--peach);color:var(--rust)}
+.status-icon svg{width:26px;height:26px}
+.result-card h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:52px;text-align:center;line-height:1.1}
+.result-card h1.fail{color:var(--rust)}
+.result-card .sub{text-align:center;color:var(--muted);font-size:15px;margin:2px 0 40px}
+/* Baris label : nilai */
+.kv{display:flex;justify-content:space-between;align-items:center;padding:12px 0}
+.kv .k{font-size:14px;color:var(--muted)}
+.kv .v{font-size:18px}
+.kv .v.big{font-size:30px;font-weight:700}
+/* Wadah baris transaksi */
+.kv-wrap{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px 0}
+.result-card .note{color:var(--muted);font-size:16px;margin:28px 0 112px}
+/* Produk yang dibeli */
+.result-item{display:flex;gap:24px;margin:24px 0 58px;align-items:flex-start}
+.result-item img{width:86px;height:108px;object-fit:cover;border-radius:10px}
+.result-item p{font-size:16px;margin-top:6px}
+.result-item small{display:block;font-size:12px;color:var(--muted);margin-top:18px}
+/* Tombol lanjutan */
+.result-actions{display:grid;gap:16px}
+
+/* ===== RESPONSIF ===== */
+@media (max-width:1100px){
+  .site-header{padding:18px 24px}
+  .main-nav{gap:20px}
+  .site-footer{grid-template-columns:1fr 1fr;gap:30px;padding:40px 24px}
+  .result-card{width:auto;max-width:100%}
+}
+
+
+/* ===== ANIMASI (CSS murni, tanpa JS) ===== */
+/* Pengganti GSAP: judul muncul naik dari bawah */
+@keyframes rise-in{
+  from{opacity:0;translate:0 .6em;clip-path:inset(0 0 100% 0)}
+  to{opacity:1;translate:0 0;clip-path:inset(-.2em -.1em -.2em -.1em)}
+}
+/* Default (semua browser): animasi saat halaman dibuka */
+.result-card h1{animation:rise-in .9s cubic-bezier(.22,1,.36,1) backwards}
+
+/* Hover tombol: naik sedikit */
+.btn-primary,.btn-outline{transition:transform .25s}
+@media (hover:hover){
+  .btn-primary:hover,.btn-outline:hover{transform:translateY(-2px)}}
+
+/* Browser modern: animasi mengikuti posisi scroll (seperti ScrollTrigger) */
+@supports (animation-timeline:view()){
+  .result-card h1{animation:rise-in linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+}
+
+/* Pengganti Lenis: scroll halus saat klik link anchor (efek inersia roda mouse tidak bisa lewat CSS) */
+html{scroll-behavior:smooth}
+
+/* Hormati pengguna yang memilih "kurangi animasi" */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+
+
+/* ===== FOOTER SELALU DI BAWAH (perbaikan) ===== */
+/* Body setinggi layar penuh; konten mengisi sisa ruang sehingga footer menempel di dasar halaman */
+html{height:100%}
+body{min-height:100vh;display:flex;flex-direction:column}
+.result-main{flex:1 0 auto}
+.site-footer{flex-shrink:0;margin-top:auto}
+/* Foto produk: latar abu agar kotak tetap terlihat */
+.order-prod img,.result-item img{background:var(--grey)}
+
+.order-catalog .order-target {
+  display: none;
+}
+
+.order-catalog:not(:has(.order-target:target)) .order-target:first-child {
+  display: block;
+}
+
+.order-catalog .order-target:target {
+  display: block;
+}

@@ -1,0 +1,44 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;background:#f0f4f9;color:#1f1f1f;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;border:0;background:none;cursor:pointer;text-align:left}
+
+.g-wrap{width:100%;max-width:460px}
+.g-card{background:#fff;border-radius:24px;box-shadow:0 2px 12px rgba(0,0,0,.08);overflow:hidden}
+.g-head{display:flex;align-items:center;gap:12px;padding:18px 28px;border-bottom:1px solid #e0e3e7;font-size:14px;color:#444746}
+.g-head svg{width:20px;height:20px}
+
+.g-body{padding:28px 28px 12px}
+.g-info h1{font-size:26px;font-weight:500;margin-bottom:6px}
+.g-info p{font-size:15px;color:#444746;margin-bottom:22px}
+.g-info strong{color:#18403a}
+
+.g-list{display:flex;flex-direction:column}
+.g-acc{display:flex;align-items:center;gap:14px;padding:14px 8px;border-bottom:1px solid #e0e3e7;border-radius:8px;transition:background .15s}
+.g-acc:hover{background:#f5f8fc}
+.g-acc:last-child{border-bottom:0}
+
+.g-avatar{width:38px;height:38px;border-radius:50%;background:#18403a;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;flex-shrink:0}
+.g-avatar.g-alt{background:#a8422b}
+.g-avatar.g-icon{background:#e8eaed;color:#444746}
+.g-avatar.g-icon svg{width:20px;height:20px}
+
+.g-detail{display:flex;flex-direction:column}
+.g-detail strong{font-size:15px;font-weight:500;color:#1f1f1f}
+.g-detail small{font-size:13px;color:#444746}
+
+.g-custom{padding:24px 28px}
+.g-field{display:block;border:1px solid #747775;border-radius:8px;padding:10px 14px;margin-bottom:16px}
+.g-field:focus-within{border-color:#0b57d0;box-shadow:0 0 0 1px #0b57d0}
+.g-field span{display:block;font-size:12px;color:#444746;margin-bottom:4px}
+.g-field input{width:100%;border:0;outline:0;font-size:15px;font-family:inherit}
+
+.g-actions{display:flex;justify-content:flex-end;gap:12px;margin-top:8px}
+.g-back{padding:10px 20px;border-radius:20px;color:#0b57d0;font-weight:500;font-size:14px}
+.g-back:hover{background:#edf2fa}
+.g-next{padding:10px 24px;border-radius:20px;background:#0b57d0;color:#fff;font-weight:500;font-size:14px}
+.g-next:hover{background:#0842a0}
+
+.g-foot{padding:14px 28px 22px;display:flex;justify-content:flex-end}
+.g-foot a{font-size:14px;font-weight:500;color:#0b57d0;padding:6px 12px;border-radius:16px}
+.g-foot a:hover{background:#edf2fa}
