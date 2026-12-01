@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manage Orders</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">Nusa Batik</div>
+    <div class="brand-sub">Indonesian Catalog</div>
+    <div class="nav-label">Operations</div>
+    <nav class="nav">
+      <a href="products.html">Batik Products</a>
+      <a href="orders.html" class="active">Orders</a>
+      <a href="users.html">User Accounts</a>
+      <a href="reports.html">Reports</a>
+    </nav>
+    <div class="sidebar-help">
+      <h4>Need help?</h4>
+      <p>A guide to managing catalogs and orders.</p>
+      <a href="#">Open help center &rarr;</a>
+    </div>
+    <div class="sidebar-user">
+      <strong>Ayu Lestari</strong>
+      <span>Administrator</span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="page-head">
+      <div>
+        <h1>Manage Orders</h1>
+        <p>Manage transactions and monitor order fulfillment.</p>
+      </div>
+    </div>
+
+    <section class="stats">
+      <div class="stat"><div class="label">New orders</div><div class="value">18</div><div class="note">Today</div></div>
+      <div class="stat"><div class="label">Processing</div><div class="value">27</div><div class="note">Needs monitoring</div></div>
+      <div class="stat"><div class="label">In transit</div><div class="value">34</div><div class="note">Shipping now</div></div>
+      <div class="stat"><div class="label">Completed</div><div class="value">486</div><div class="note">This month</div></div>
+    </section>
+
+    <div class="toolbar">
+      <input class="field" type="text" placeholder="Search order number or customer...">
+      <div class="field center">01–20 Sep 2026</div>
+      <div class="field center">All statuses</div>
+    </div>
+
+    <section class="table-card">
+      <table>
+        <thead>
+          <tr><th>Order</th><th>Customer</th><th>Date</th><th>Total</th><th>Payment</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+          <tr class="sel" style="height:64px">
+            <td style="height:64px">#NB-260918-1042</td><td style="height:64px">Dian Puspita</td><td style="height:64px">18 Sep 2026</td><td style="height:64px">Rp 1.430.000</td>
+            <td style="height:64px"><span class="badge ok" style="width:112px">Paid</span></td>
+            <td style="height:64px"><span class="badge ok" style="width:112px">Processing</span></td>
+          </tr>
+          <tr>
+            <td style="height:64px">#NB-260918-1041</td><td style="height:64px">Raka Pradana</td><td style="height:64px">18 Sep 2026</td><td style="height:64px">Rp 825.000</td>
+            <td style="height:64px"><span class="badge ok">Paid</span></td>
+            <td style="height:64px"><span class="badge ok">Shipped</span></td>
+          </tr>
+          <tr>
+            <td style="height:64px">#NB-260917-1038</td><td style="height:64px">Sinta Maharani</td><td style="height:64px">17 Sep 2026</td><td style="height:64px">Rp 2.125.000</td>
+            <td style="height:64px"><span class="badge warn">Pending</span></td>
+            <td style="height:64px">Awaiting payment</td>
+          </tr>
+          <tr>
+            <td style="height:64px">#NB-260917-1036</td><td style="height:64px">Bagus Santoso</td><td style="height:64px">17 Sep 2026</td><td style="height:64px">Rp 685.000</td>
+            <td style="height:64px"><span class="badge ok">Paid</span></td>
+            <td style="height:64px"><span class="badge ok">Completed</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="detail-card">
+      <div class="detail">
+        <div>
+          <div class="small-label">Order details</div>
+          <div class="order-no">#NB-260918-1042</div>
+          <div class="small-label">Customer</div>
+          <div class="cust-name">Dian Puspita</div>
+          <div class="cust-mail">dian.puspita@email.id</div>
+        </div>
+        <div class="items">
+          <div class="small-label">2 items</div>
+          <div class="row"><span>Kawung Senja × 1</span><span>Rp 685.000</span></div>
+          <div class="row"><span>Mega Mendung Laut × 1</span><span>Rp 745.000</span></div>
+          <div class="total"><span>Total</span><strong>Rp 1.430.000</strong></div>
+        </div>
+        <div class="actions">
+          <a href="#" class="btn block">Update status</a>
+          <a href="#" class="btn light block">Print invoice</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
